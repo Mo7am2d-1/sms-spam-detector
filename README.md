@@ -1,7 +1,6 @@
 # SMS Spam Detector
 
-A practice project from my machine learning course, and my first small
-NLP project. It classifies SMS messages as spam or ham (legitimate) using
+Practice project built with AI assistance on a public dataset. It classifies SMS messages as spam or ham (legitimate) using
 TF-IDF features, and includes a Streamlit web app where you can test your
 own messages.
 
